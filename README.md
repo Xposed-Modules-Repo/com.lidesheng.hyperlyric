@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/limczhh/HyperLyric/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License GPL-3.0"/></a>
-  <a href="https://github.com/limczhh/HyperLyric/releases"><img src="https://img.shields.io/github/downloads/limczhh/HyperLyric/total?style=flat&color=orange" alt="Downloads"/></a>
+  <a href="https://github.com/Xposed-Modules-Repo/com.lidesheng.hyperlyric/releases"><img src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.lidesheng.hyperlyric/total?style=flat&color=orange" alt="Downloads"/></a>
   <a href="https://qm.qq.com/q/5ZiRlGtvkQ"><img src="https://img.shields.io/badge/QQ 交流群-0084FF?style=flat&logo=qq&logoColor=white" alt="QQ Group"/></a>
   <a href="https://t.me/MiniLeaf"><img src="https://img.shields.io/badge/Telegram 频道-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
